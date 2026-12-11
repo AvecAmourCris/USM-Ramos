@@ -1,0 +1,22 @@
+# Respuestas - Tarea 1 EDD
+
+## Respuesta 1 - Readme.md
+El Readme.md es esencial en todo proyecto, pues es la carta de presentacion de este al otros desarrolladores que no necesariamente estan involucradosen el desarrollo, la utilidad de este radica no solo en presentar el proyecto, sino tambien describir sus caracteristicas, su funcionamiento, compilamiento y ejecuccion, lo que permite que cualquiera que no conozca el codigo de antemano sea capaz de hacer uso de el de forma correcta.
+
+## Respuesta 2 - MAKEFILE
+En pocas palabras la utilidad de MAKEFILE radica en su capacidad para automatizar y hacer mas sencilla la compilacion de proyectos, en el caso de nuestra entrega evita tener que escribir el comando g++cada vez que queramos usar el codigo ademas de asegurarse que los archivos que son dependencias unos de otros (.h) se ejecuten de forma correcta. Para personas ajenas a un proyecto su mayor utilidad es la automatizacion de compilacion y manejo de proyectos asegurandose que todos los archivos esten correctamente enlazados y las depenencias bien ordenadas. En cuanto a que lenguajes usa, los clasicos son c/c++ pues son lenguajes compilados por terminal, pero tambien es posible usarlo en otros lenguajes como Java, Python, Ada o Fortran. Las consideraciones que se deben tomar, son la correcta sintaxis del makefile, comenzando cada linea con su caracter de tabulacion, la limpieza, que un clean que permita eliminar los archivos temporales o ejecutables y definir correctamente las dependencias.
+
+## Respuesta 3 - Git
+Git y Github son dos tecnologias esenciales para el desarrollo de este tipo de proyectos, pues le permite a multiples personas colaborar a la distancia y publicar codigo de forma sencilla, agilizando la produccion y la creacion de prototipos o ciertas partes concretas de un proyecto con las branches. En proyectos mas grandes de 3 o mas personas estas tecnologias son indispensables, pues permiten avanzar el pryecto sin la necesidad de reunirse todos al mismo tiempo, crear versiones separadas de la principal, hacer versiones de control y prueba, trabajar en paralelo en distintas partes y publicar a distintos tiempos sin tener que esperar a los demas integrantes.
+
+## Respuesta 4 - Funciones
+Es sumamente util comentar las funciones en un proyecto pues permiten entender de forma sencilla el proposito, el retorno, las variables, la ejecucion y el retorno de una funcion, permitiendo agilizar la comprension de el codigo. No documentar las funciones podria resultar en un codigo no solo desordenado y complejo de leer sino ademas de uno que es incapaz de comprender sin ser parte del desarrollo de este, ademas de que en proyectos que toman mucho tiempo crear, comentar estas funciones podria refrescar nuestra memoria y evitar errores futuros.
+
+## Respuesta 5 - Sinergia de herramientas y métodos
+En pocas palabras la relevancia de utilizar estas cuatro herramientas radica en su capacidad para organizar y hacer más profesional el desarrollo de proyectos. En el caso de nuestra entrega, utilizar Git y GitHub evita que perdamos progreso o nos pisemos el código al trabajar en conjunto de 3 o más personas, además de asegurarse que al documentar las funciones internamente cualquier integrante pueda entender la lógica sin tener que leer todo desde cero. Para personas ajenas a un proyecto su mayor utilidad es la combinación del README.md con el MAKEFILE, asegurándose que los usuarios entiendan rápidamente de qué trata el programa y puedan compilarlo de forma automatizada sin frustraciones. En cuanto a cómo se complementan, funcionan como un ecosistema perfecto: Git respalda el trabajo, la documentación aclara el código, el Makefile ejecuta todo fácilmente y el README presenta el resultado. Las consideraciones que se deben tomar son que, al usar estas cuatro metodologías juntas, el proyecto se vuelve muchísimo más ordenado, reproducible y amigable con cualquier usuario externo que quiera evaluarlo o utilizarlo.
+
+## Fuentes:
+
+Chacon, S., & Straub, B. (2014). Pro Git (2nd ed.). Apress. Recuperado de https://git-scm.com/book/es/v2
+
+Free Software Foundation. (2023). GNU Make Manual. Recuperado de https://www.gnu.org/software/make/manual/make.html
